@@ -1,0 +1,385 @@
+{
+  "cards": [
+    {
+      "id": "card-01",
+      "front": "Photosynthesis equation",
+      "back": "6CO2 + 6H2O -> C6H12O6 + 6O2",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval_days": 0,
+      "due": "",
+      "lapses": 0,
+      "history": []
+    },
+    {
+      "id": "card-02",
+      "front": "Capital of Japan",
+      "back": "Tokyo",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval_days": 0,
+      "due": "",
+      "lapses": 0,
+      "history": []
+    },
+    {
+      "id": "card-03",
+      "front": "Derivative of x^3",
+      "back": "3x^2",
+      "repetitions": 1,
+      "ease": 2.5,
+      "interval_days": 1,
+      "due": "2026-12-31",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-04",
+      "front": "HTTP status 404",
+      "back": "Not Found",
+      "repetitions": 2,
+      "ease": 2.6,
+      "interval_days": 6,
+      "due": "2026-12-30",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-05",
+      "front": "Water boiling point at sea level",
+      "back": "100 C",
+      "repetitions": 3,
+      "ease": 2.5,
+      "interval_days": 15,
+      "due": "2027-01-02",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-06",
+      "front": "Author of Hamlet",
+      "back": "William Shakespeare",
+      "repetitions": 2,
+      "ease": 2.36,
+      "interval_days": 6,
+      "due": "2027-01-03",
+      "lapses": 1,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-07",
+      "front": "Spanish for 'library'",
+      "back": "biblioteca",
+      "repetitions": 4,
+      "ease": 2.7,
+      "interval_days": 38,
+      "due": "2027-01-05",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-08",
+      "front": "Chemical symbol for gold",
+      "back": "Au",
+      "repetitions": 1,
+      "ease": 2.5,
+      "interval_days": 1,
+      "due": "2026-12-29",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-09",
+      "front": "Largest planet",
+      "back": "Jupiter",
+      "repetitions": 5,
+      "ease": 2.8,
+      "interval_days": 95,
+      "due": "2027-01-20",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-10",
+      "front": "Binary of decimal 10",
+      "back": "1010",
+      "repetitions": 3,
+      "ease": 2.42,
+      "interval_days": 14,
+      "due": "2027-01-01",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-11",
+      "front": "French for 'thank you'",
+      "back": "merci",
+      "repetitions": 2,
+      "ease": 2.5,
+      "interval_days": 6,
+      "due": "2027-01-04",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-12",
+      "front": "Speed of light",
+      "back": "299,792 km/s",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval_days": 0,
+      "due": "",
+      "lapses": 0,
+      "history": []
+    },
+    {
+      "id": "card-13",
+      "front": "Mitochondria role",
+      "back": "Produces ATP (energy)",
+      "repetitions": 4,
+      "ease": 2.6,
+      "interval_days": 40,
+      "due": "2027-01-08",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-14",
+      "front": "Square root of 144",
+      "back": "12",
+      "repetitions": 3,
+      "ease": 2.5,
+      "interval_days": 15,
+      "due": "2026-12-31",
+      "lapses": 1,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-15",
+      "front": "Git command to stage all",
+      "back": "git add -A",
+      "repetitions": 2,
+      "ease": 2.5,
+      "interval_days": 6,
+      "due": "2027-01-06",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-16",
+      "front": "Capital of Egypt",
+      "back": "Cairo",
+      "repetitions": 6,
+      "ease": 2.9,
+      "interval_days": 180,
+      "due": "2027-03-01",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-17",
+      "front": "H2SO4 common name",
+      "back": "Sulfuric acid",
+      "repetitions": 1,
+      "ease": 2.36,
+      "interval_days": 1,
+      "due": "2027-01-01",
+      "lapses": 1,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    },
+    {
+      "id": "card-18",
+      "front": "Past tense of 'teach'",
+      "back": "taught",
+      "repetitions": 3,
+      "ease": 2.5,
+      "interval_days": 15,
+      "due": "2027-01-07",
+      "lapses": 0,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        },
+        {
+          "date": "2026-12-15",
+          "grade": 4
+        }
+      ]
+    }
+  ]
+}
